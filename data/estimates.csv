@@ -1,0 +1,31 @@
+estimate_id,project_id,material,planned_quantity,planned_unit_price
+1,1,Insulation,4311,361.94
+2,1,Steel Rebar,653,115.24
+3,1,Gravel,1209,103.73
+4,1,Electrical Cables,4736,363.24
+5,1,Bricks,1613,192.83
+6,1,Ceramic Tiles,933,312.16
+7,2,Electrical Cables,4512,46.55
+8,2,Drywall,4456,458.38
+9,2,Sand,2410,496.75
+10,2,Insulation,2708,275.19
+11,2,Steel Rebar,3579,28.37
+12,2,Plumbing Pipes,807,412.94
+13,3,Concrete,3552,496.74
+14,3,Gravel,3589,164.83
+15,3,Glass Panels,633,11.6
+16,3,Roofing Materials,2871,398.46
+17,3,Aluminum Frames,3855,68.88
+18,3,Plumbing Pipes,4143,343.07
+19,4,Steel Rebar,817,401.16
+20,4,Gravel,2502,435.3
+21,4,Concrete,2979,360.24
+22,4,Roofing Materials,2951,189.2
+23,4,Ceramic Tiles,3302,344.67
+24,4,Cement,2364,348.61
+25,5,Ceramic Tiles,3450,397.06
+26,5,Steel Rebar,2432,180.58
+27,5,Concrete,1477,244.41
+28,5,Glass Panels,1103,339.52
+29,5,Paint,2917,272.61
+30,5,Aluminum Frames,2022,333.97

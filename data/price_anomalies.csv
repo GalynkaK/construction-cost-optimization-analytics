@@ -1,0 +1,4 @@
+estimate_id,project_id,material,planned_cost,planned_unit_price,cost_id,supplier,purchase_date,quantity,unit_price,total_cost,price_variance_pct
+14,3,Gravel,3589.0,164.83,14,TileHouse,2024-03-25,3601.61,203.16,731703.0876,23.25426196687495
+17,3,Aluminum Frames,3855.0,68.88,17,PipeFlow,2024-11-16,3513.72,83.04,291779.3088,20.557491289198623
+24,4,Cement,2364.0,348.61,24,ElectroMax,2024-02-14,2185.23,429.2,937900.716,23.11752388055419

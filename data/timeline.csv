@@ -1,0 +1,31 @@
+timeline_id,project_id,phase,contractor,planned_start,actual_start,planned_end,actual_end
+1,1,Foundation,Gamma Roofing,2024-01-01,2024-01-03,2024-03-04,2024-03-22
+2,1,Structural Works,ElectroMax,2024-02-15,2024-02-17,2024-03-20,2024-04-05
+3,1,Roofing,ElectroMax,2024-02-25,2024-02-29,2024-05-19,2024-05-22
+4,1,Electrical Works,Gamma Roofing,2024-01-25,2024-01-28,2024-03-01,2024-03-06
+5,1,Plumbing,Omega Construction,2024-01-09,2024-01-12,2024-02-09,2024-02-12
+6,1,Finishing,Omega Construction,2024-02-15,2024-02-20,2024-03-17,2024-03-31
+7,2,Foundation,Omega Construction,2024-01-21,2024-01-25,2024-03-13,2024-03-13
+8,2,Structural Works,Beta Builders,2024-01-24,2024-01-28,2024-03-23,2024-04-04
+9,2,Roofing,Delta Interiors,2024-02-26,2024-02-26,2024-04-24,2024-05-12
+10,2,Electrical Works,Gamma Roofing,2024-01-04,2024-01-05,2024-04-23,2024-05-10
+11,2,Plumbing,Omega Construction,2024-01-27,2024-01-27,2024-04-01,2024-04-15
+12,2,Finishing,Gamma Roofing,2024-02-02,2024-02-03,2024-05-04,2024-05-08
+13,3,Foundation,Delta Interiors,2024-02-27,2024-02-27,2024-06-22,2024-07-07
+14,3,Structural Works,Omega Construction,2024-02-05,2024-02-09,2024-03-23,2024-03-29
+15,3,Roofing,Alpha Construction,2024-01-19,2024-01-24,2024-03-11,2024-03-14
+16,3,Electrical Works,Beta Builders,2024-02-13,2024-02-18,2024-05-24,2024-06-10
+17,3,Plumbing,Delta Interiors,2024-02-07,2024-02-10,2024-03-29,2024-03-30
+18,3,Finishing,Alpha Construction,2024-01-03,2024-01-06,2024-04-11,2024-04-22
+19,4,Foundation,Alpha Construction,2024-01-08,2024-01-11,2024-02-13,2024-03-04
+20,4,Structural Works,Beta Builders,2024-02-22,2024-02-22,2024-05-30,2024-06-05
+21,4,Roofing,ElectroMax,2024-02-05,2024-02-10,2024-03-07,2024-03-09
+22,4,Electrical Works,ElectroMax,2024-01-30,2024-02-02,2024-03-29,2024-04-15
+23,4,Plumbing,ElectroMax,2024-02-07,2024-02-09,2024-05-07,2024-05-16
+24,4,Finishing,Delta Interiors,2024-02-04,2024-02-05,2024-05-13,2024-05-30
+25,5,Foundation,Beta Builders,2024-02-19,2024-02-22,2024-04-10,2024-04-19
+26,5,Structural Works,Alpha Construction,2024-01-14,2024-01-14,2024-02-20,2024-02-29
+27,5,Roofing,Alpha Construction,2024-02-17,2024-02-20,2024-03-25,2024-04-01
+28,5,Electrical Works,Omega Construction,2024-01-11,2024-01-14,2024-02-18,2024-02-21
+29,5,Plumbing,Gamma Roofing,2024-01-17,2024-01-17,2024-02-24,2024-03-06
+30,5,Finishing,Alpha Construction,2024-02-01,2024-02-04,2024-03-25,2024-03-25
